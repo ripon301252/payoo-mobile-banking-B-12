@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+body{
+    font-family: "Outfit", sans-serif;
+}
+
+.money{
+    
+    background-color: #f3f8fe;
+    border: 1px solid #0874f2;
+}     
+
+.color{
+    color: #0874f2;
+}
